@@ -1,4 +1,4 @@
-3, 4 and 5 were generated with "Make a shorter version of the reference texts of Notebook https://github.com/mille-s/Build_KGs_entities/blob/main/DBpedia_dataset.ipynb.
+3, 4 and 5 were generated with "Make a shorter version of the reference texts" of Notebook https://github.com/mille-s/Build_KGs_entities/blob/main/DBpedia_dataset.ipynb.
 
 3 has 95% of original sentences.
 
