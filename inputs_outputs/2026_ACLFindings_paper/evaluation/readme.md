@@ -27,16 +27,25 @@ ok- 5-Mark (4h-GA, 2h-EN)
 I first selected 60 texts for sampling, then reduced to 30 because of the time it would take to evaluate. I kept both files.
 
 project_dir_path = '/content'
+
 rdf_path = os.path.join(project_dir_path, 'testdata')
+
 csv_path = os.path.join(project_dir_path, 'csv_sampling')
+
 subtask = 'D2T-1'#@param['D2T-1', 'D2T-2']
+
 dataset = 'FA'#@param['CFA', 'FA', 'FI']
+
 seed = 49#@param
 
 stratify_categories = 'ignoreCategories'#@param['allCategories', 'seenUnseen', 'ignoreCategories']
+
 number_samples = "30"#@param[14, 15, 20, 21, 30, 40, 50, 60, 70, 80, 90, 100, 120, 150, 175, 180, 200, 300, 400, 500]
+
 num_samples = int(number_samples)
+
 exclude_size = 'none'#@param['none', '1 only', '1 and 2']
+
 project = 'LongInput_group20'#@param['WebNLG', 'GEM', 'LongInput_group10', 'LongInput_group20']
 
 
@@ -79,3 +88,26 @@ project = 'LongInput_group20'#@param['WebNLG', 'GEM', 'LongInput_group10', 'Long
 - geography  |  21
 - history  |  2
 - people  |  7
+
+## Parameters Latin square assignment - 30
+
+num_outputs_per_size = 3  #@param{type:'slider', min:1, max:10}
+
+num_annotators = 6        #@param{type:'slider', min:1, max:10}
+
+
+## Log Latin square assignment - 30
+
+dico_sampled_ids_per_size: normalised size ranges (starting from 0) and the corresponding sampled text IDs (starting from 0):
+
+ {0: [570, 88, 246], 1: [213, 456, 348], 2: [652, 64, 332], 3: [479, 0, 303], 4: [25, 137, 141], 5: [147, 52, 91], 6: [126, 165, 74], 7: [117, 124, 13], 8: [76, 68, 34], 9: [144, 53, 140]}
+
+Chose offset = 2 for 6 annotators.
+- Annotator 0: 30 items.
+- Annotator 1: 28 items.
+- Annotator 2: 28 items.
+- Annotator 3: 30 items.
+- Annotator 4: 32 items.
+- Annotator 5: 32 items.
+
+3/size: Size 0: 0-2; Size 1: 3-5; Size 2: 6-8; Size 3: 9-11; Size 4: 12-14; Size 5: 15-17; Size 6: 18-20; Size 7: 21-23; Size 8: 24-26; Size 9: 27-29
