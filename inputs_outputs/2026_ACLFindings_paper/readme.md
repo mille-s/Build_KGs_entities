@@ -36,10 +36,3 @@ Log XML building (full entity list at the end of the document)
 ---------------------
 669 new datapoints were created in total (between 8 and 199 triples in input; up to 3to6 instances of the same property in input).
 Average number of triples per input: 37.44394618834081
-
-# \*\_D2T-1-FA\_\*.txt
-
-These are the output files of the three systems in each of the two languages:
-- e2e: end-to-end;
-- default: single worker multi-task;
-- unified: multi-agent multi-task.
